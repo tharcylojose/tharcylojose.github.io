@@ -8,8 +8,8 @@ let currentLang = "pt";
 const I18N = {
   pt: {
     "nav.about": "Sobre",
-    "nav.live": "Rodando na Prática",
-    "nav.playground": "Playground ETL",
+    "nav.live": "Ao Vivo",
+    "nav.playground": "Playground",
     "nav.projects": "Projetos",
     "live.eyebrow": "// EXECUÇÃO REAL EM CONTAINERS DOCKER",
     "live.title": "Projetos Rodando na Prática",
@@ -125,7 +125,7 @@ const I18N = {
   en: {
     "nav.about": "About",
     "nav.live": "Live Runs",
-    "nav.playground": "ETL Playground",
+    "nav.playground": "Playground",
     "nav.projects": "Projects",
     "live.eyebrow": "// REAL DOCKER CONTAINER EXECUTION",
     "live.title": "Projects Running in Action",
