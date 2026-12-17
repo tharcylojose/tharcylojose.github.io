@@ -9,22 +9,32 @@ const I18N = {
   pt: {
     "nav.about": "Sobre",
     "nav.live": "Ao Vivo",
-    "nav.playground": "Playground",
+    "nav.playground": "SQL & ETL",
     "nav.projects": "Projetos",
-    "live.eyebrow": "// EXECUÇÃO REAL EM CONTAINERS DOCKER",
+    "live.eyebrow": "// VÍDEO REAL EM DOCKER • SIMULADOR AO VIVO • CÓDIGO DE PRODUÇÃO",
     "live.title": "Projetos Rodando na Prática",
-    "live.subtitle": "Capturas e métricas reais extraídas dos pipelines em execução (Kafka, Airflow, FastAPI, PostgreSQL 16, MongoDB 7 e LocalStack AWS).",
-    "live.t0": "📊 Streamlit + Kafka (2.082 pedidos)",
-    "live.t1": "⚙️ Apache Airflow DAG (25+ runs)",
-    "live.t2": "🏛️ FastAPI Lakehouse OLTP (200 OK)",
-    "live.t3": "☁️ AWS LocalStack (S3 + DynamoDB)",
-    "live.t4": "🗄️ SQL + MongoDB (Poliglota)",
-    "live.inspectBtn": "Raio-X Completo",
+    "live.subtitle": "Assista às gravações reais em Docker (30fps), opere os simuladores de eventos/API em tempo real ou inspecione o código Python/SQL de cada nó.",
+    "live.t0": "🎬 Streamlit + Kafka (2.922 pedidos)",
+    "live.t1": "🎬 Apache Airflow DAG (Trigger + Logs)",
+    "live.t2": "🎬 FastAPI Lakehouse (OLTP Vivo)",
+    "live.t3": "⌨️ AWS LocalStack (Terminal Vivo)",
+    "live.t4": "⌨️ SQL + MongoDB (Terminal Vivo)",
+    "live.mMedia": "🎬 Vídeo / Terminal",
+    "live.mSim": "⚡ Operar ao Vivo",
+    "live.mCode": "💻 Código Real",
+    "live.inspectBtn": "Raio-X",
     "live.zoomBtn": "Tela Cheia",
-    "proj.liveBadge": "Rodando • PG16 + Mongo rs0 + FastAPI",
-    "proj.liveBadgeEcom": "Rodando • 2.082 Pedidos + 25 DAG Runs",
-    "proj.liveBadgeAws": "Rodando • S3 Raw/Processed + DynamoDB",
-    "proj.liveBadgeOnb": "Rodando • 40 Registros SQL ↔ MongoDB",
+    "sql.eyebrow": "// MOTOR SQLITE 3.46 WEBASSEMBLY RODANDO NO NAVEGADOR",
+    "sql.title": "Data Lab: Console SQL Real & Simulador ETL",
+    "sql.subtitle": "Consulte com SQL de verdade as tabelas exportadas dos containers Docker ou teste o pipeline de limpeza e deduplicação JSON.",
+    "sql.tabSql": "🗄️ Console SQL Real (Wasm)",
+    "sql.tabEtl": "🧹 Pipeline ETL (Dedup & DLQ)",
+    "sql.tablesLbl": "Tabelas reais carregadas:",
+    "sql.resultTitle": "Resultado Analítico & Gráfico Automático",
+    "proj.liveBadge": "🎬 Vídeo Real • PG16 WAL + Mongo rs0 + FastAPI",
+    "proj.liveBadgeEcom": "🎬 Vídeo Real • 2.922 Pedidos + 26 DAG Runs",
+    "proj.liveBadgeAws": "⌨️ Terminal Vivo • S3 Raw/Processed + DynamoDB",
+    "proj.liveBadgeOnb": "⌨️ Terminal Vivo • 40 Registros SQL ↔ MongoDB",
     "etl.eyebrow": "// SIMULADOR PRÁTICO DE DADOS",
     "etl.title": "Playground Interativo: Pipeline ETL em Ação",
     "etl.runBtn": "Executar Pipeline ETL",
@@ -125,22 +135,32 @@ const I18N = {
   en: {
     "nav.about": "About",
     "nav.live": "Live Runs",
-    "nav.playground": "Playground",
+    "nav.playground": "SQL & ETL",
     "nav.projects": "Projects",
-    "live.eyebrow": "// REAL DOCKER CONTAINER EXECUTION",
+    "live.eyebrow": "// REAL DOCKER VIDEO • LIVE SIMULATORS • PRODUCTION CODE",
     "live.title": "Projects Running in Action",
-    "live.subtitle": "Verified screenshots and real telemetry captured from running Docker pipelines (Kafka, Airflow, FastAPI, PostgreSQL 16, MongoDB 7, and AWS LocalStack).",
-    "live.t0": "📊 Streamlit + Kafka (2,082 orders)",
-    "live.t1": "⚙️ Apache Airflow DAG (25+ runs)",
-    "live.t2": "🏛️ FastAPI Lakehouse OLTP (200 OK)",
-    "live.t3": "☁️ AWS LocalStack (S3 + DynamoDB)",
-    "live.t4": "🗄️ SQL + MongoDB (Polyglot)",
-    "live.inspectBtn": "Full Architecture",
+    "live.subtitle": "Watch real 30fps Docker recordings, operate live event/API simulators, or inspect the production Python/SQL code of every node.",
+    "live.t0": "🎬 Streamlit + Kafka (2,922 orders)",
+    "live.t1": "🎬 Apache Airflow DAG (Trigger + Logs)",
+    "live.t2": "🎬 FastAPI Lakehouse (Live OLTP)",
+    "live.t3": "⌨️ AWS LocalStack (Live Terminal)",
+    "live.t4": "⌨️ SQL + MongoDB (Live Terminal)",
+    "live.mMedia": "🎬 Video / Terminal",
+    "live.mSim": "⚡ Operate Live",
+    "live.mCode": "💻 Real Code",
+    "live.inspectBtn": "X-Ray",
     "live.zoomBtn": "Full Screen",
-    "proj.liveBadge": "Running • PG16 + Mongo rs0 + FastAPI",
-    "proj.liveBadgeEcom": "Running • 2,082 Orders + 25 DAG Runs",
-    "proj.liveBadgeAws": "Running • S3 Raw/Processed + DynamoDB",
-    "proj.liveBadgeOnb": "Running • 40 Records SQL ↔ MongoDB",
+    "sql.eyebrow": "// IN-BROWSER SQLITE 3.46 WEBASSEMBLY ENGINE",
+    "sql.title": "Data Lab: Real SQL Console & ETL Simulator",
+    "sql.subtitle": "Query real tables exported from Docker containers using live SQL or test JSON deduplication & quality gates.",
+    "sql.tabSql": "🗄️ Real SQL Console (Wasm)",
+    "sql.tabEtl": "🧹 ETL Pipeline (Dedup & DLQ)",
+    "sql.tablesLbl": "Loaded Docker tables:",
+    "sql.resultTitle": "Analytical Output & Auto-Chart",
+    "proj.liveBadge": "🎬 Real Video • PG16 WAL + Mongo rs0 + FastAPI",
+    "proj.liveBadgeEcom": "🎬 Real Video • 2,922 Orders + 26 DAG Runs",
+    "proj.liveBadgeAws": "⌨️ Live Terminal • S3 Raw/Processed + DynamoDB",
+    "proj.liveBadgeOnb": "⌨️ Live Terminal • 40 Records SQL ↔ MongoDB",
     "etl.eyebrow": "// HANDS-ON DATA SIMULATOR",
     "etl.title": "Interactive Playground: Live ETL Pipeline",
     "etl.runBtn": "Run ETL Pipeline",
@@ -856,11 +876,11 @@ const XRAY_DATA = {
       title: "E-commerce Data Lakehouse & CDC Platform",
       previewLabel: "http://localhost:8000/docs • FastAPI + PostgreSQL 16 (WAL) + MongoDB 7 (rs0)",
       shots: [
-        { label: "🏛️ Swagger UI — GET /stats/oltp (200 OK)", src: "assets/demos/lakehouse-fastapi-live.png" }
+        { label: "🎬 Vídeo Real — Swagger OLTP (65 pedidos • 707 eventos)", src: "assets/demos/lakehouse-fastapi-live.mp4", poster: "assets/demos/lakehouse-fastapi-live.png" }
       ],
       kpis: [
-        ["POSTGRESQL 16 (WAL)", "24 pedidos • R$ 74.059"],
-        ["MONGODB 7 (RS0)", "240 eventos + 6 caos"],
+        ["POSTGRESQL 16 (WAL)", "65 pedidos • R$ 207.596"],
+        ["MONGODB 7 (RS0)", "707 eventos + 21 caos"],
         ["ARQUITETURA", "CDC • Parquet • dbt"]
       ],
       bars: [48, 64, 72, 85, 80, 92, 96, 100],
@@ -875,11 +895,11 @@ const XRAY_DATA = {
       title: "E-commerce Data Lakehouse & CDC Platform",
       previewLabel: "http://localhost:8000/docs • FastAPI + PostgreSQL 16 (WAL) + MongoDB 7 (rs0)",
       shots: [
-        { label: "🏛️ Swagger UI — GET /stats/oltp (200 OK)", src: "assets/demos/lakehouse-fastapi-live.png" }
+        { label: "🎬 Real Video — Swagger OLTP (65 orders • 707 events)", src: "assets/demos/lakehouse-fastapi-live.mp4", poster: "assets/demos/lakehouse-fastapi-live.png" }
       ],
       kpis: [
-        ["POSTGRESQL 16 (WAL)", "24 orders • R$ 74,059"],
-        ["MONGODB 7 (RS0)", "240 events + 6 chaos"],
+        ["POSTGRESQL 16 (WAL)", "65 orders • R$ 207,596"],
+        ["MONGODB 7 (RS0)", "707 events + 21 chaos"],
         ["LAKEHOUSE", "CDC • Parquet • dbt"]
       ],
       bars: [48, 64, 72, 85, 80, 92, 96, 100],
@@ -896,13 +916,13 @@ const XRAY_DATA = {
       title: "Pipeline de Pedidos de E-commerce",
       previewLabel: "Docker Real — Kafka (:9092) + Airflow (:8080) + PostgreSQL (:5433) + Streamlit (:8501)",
       shots: [
-        { label: "📊 Painel Streamlit (2.082 Pedidos)", src: "assets/demos/ecommerce-streamlit-live.png" },
-        { label: "⚙️ Apache Airflow DAG (25+ Runs OK)", src: "assets/demos/ecommerce-airflow-live.png" }
+        { label: "🎬 Vídeo Streamlit (2.922 Pedidos Ao Vivo)", src: "assets/demos/ecommerce-streamlit-live.mp4", poster: "assets/demos/ecommerce-streamlit-live.png" },
+        { label: "🎬 Vídeo Airflow DAG (Trigger + Logs)", src: "assets/demos/ecommerce-airflow-live.mp4", poster: "assets/demos/ecommerce-airflow-live.png" }
       ],
       kpis: [
-        ["KAFKA → POSTGRES 16", "2.082 pedidos reais"],
-        ["RECEITA ACUMULADA", "R$ 868.910,41"],
-        ["AIRFLOW DAG", "25+ runs (SUCCESS)"]
+        ["KAFKA → POSTGRES 16", "2.922 pedidos reais"],
+        ["RECEITA ACUMULADA", "R$ 1.220.474,14"],
+        ["AIRFLOW DAG", "26+ runs (SUCCESS)"]
       ],
       bars: [42, 68, 55, 84, 76, 95, 88, 100],
       steps: [
@@ -916,13 +936,13 @@ const XRAY_DATA = {
       title: "E-commerce Order Data Pipeline",
       previewLabel: "Live Docker — Kafka (:9092) + Airflow (:8080) + PostgreSQL (:5433) + Streamlit (:8501)",
       shots: [
-        { label: "📊 Streamlit Dashboard (2,082 Orders)", src: "assets/demos/ecommerce-streamlit-live.png" },
-        { label: "⚙️ Apache Airflow DAG (25+ Runs OK)", src: "assets/demos/ecommerce-airflow-live.png" }
+        { label: "🎬 Live Streamlit Video (2,922 Orders)", src: "assets/demos/ecommerce-streamlit-live.mp4", poster: "assets/demos/ecommerce-streamlit-live.png" },
+        { label: "🎬 Live Airflow Video (Trigger + Logs)", src: "assets/demos/ecommerce-airflow-live.mp4", poster: "assets/demos/ecommerce-airflow-live.png" }
       ],
       kpis: [
-        ["KAFKA → POSTGRES 16", "2,082 real orders"],
-        ["GROSS REVENUE", "R$ 868,910.41"],
-        ["AIRFLOW DAG", "25+ runs (SUCCESS)"]
+        ["KAFKA → POSTGRES 16", "2,922 real orders"],
+        ["GROSS REVENUE", "R$ 1,220,474.14"],
+        ["AIRFLOW DAG", "26+ runs (SUCCESS)"]
       ],
       bars: [42, 68, 55, 84, 76, 95, 88, 100],
       steps: [
@@ -1068,21 +1088,24 @@ function openXrayModal(key) {
   let visualHtml = "";
 
   if (hasShots) {
+    const renderMediaTag = (s) =>
+      s.src.endsWith(".mp4")
+        ? `<video src="${s.src}" poster="${s.poster || ""}" autoplay loop muted playsinline controls class="modal-live-video"></video>`
+        : `<a href="${s.src}" target="_blank" rel="noopener" title="Abrir imagem em tamanho original"><img src="${s.src}" alt="${entry.title}" /></a>`;
+
     const tabsHtml =
       entry.shots.length > 1
         ? `<div class="modal-shot-tabs">${entry.shots
             .map(
               (s, idx) =>
-                `<button type="button" class="modal-shot-tab ${idx === 0 ? "active" : ""}" data-shot-src="${s.src}">${s.label}</button>`
+                `<button type="button" class="modal-shot-tab ${idx === 0 ? "active" : ""}" data-shot-idx="${idx}">${s.label}</button>`
             )
             .join("")}</div>`
         : "";
     visualHtml = `
       ${tabsHtml}
-      <div class="modal-live-shot">
-        <a href="${entry.shots[0].src}" target="_blank" rel="noopener" id="modal-shot-link" title="Abrir imagem em tamanho original">
-          <img src="${entry.shots[0].src}" alt="${entry.title}" id="modal-shot-img" />
-        </a>
+      <div class="modal-live-shot" id="modal-live-shot-box">
+        ${renderMediaTag(entry.shots[0])}
       </div>
     `;
   } else {
@@ -1120,11 +1143,13 @@ function openXrayModal(key) {
     tabBtn.addEventListener("click", () => {
       xrayBody.querySelectorAll(".modal-shot-tab").forEach((b) => b.classList.remove("active"));
       tabBtn.classList.add("active");
-      const src = tabBtn.dataset.shotSrc;
-      const imgEl = document.getElementById("modal-shot-img");
-      const linkEl = document.getElementById("modal-shot-link");
-      if (imgEl) imgEl.src = src;
-      if (linkEl) linkEl.href = src;
+      const s = entry.shots[parseInt(tabBtn.dataset.shotIdx, 10)];
+      const box = document.getElementById("modal-live-shot-box");
+      if (s && box) {
+        box.innerHTML = s.src.endsWith(".mp4")
+          ? `<video src="${s.src}" poster="${s.poster || ""}" autoplay loop muted playsinline controls class="modal-live-video"></video>`
+          : `<a href="${s.src}" target="_blank" rel="noopener"><img src="${s.src}" alt="${entry.title}" /></a>`;
+      }
     });
   });
 
@@ -1367,7 +1392,7 @@ function applyLanguage(lang) {
   }
 
   activatePipeline(activePipeIndex);
-  if (typeof renderLiveDemo === "function") renderLiveDemo(activeLiveIdx, false);
+  if (typeof window.refreshLiveShowcaseLang === "function") window.refreshLiveShowcaseLang();
 }
 
 function toggleLanguage() {
@@ -1605,187 +1630,3 @@ function runEtlSimulation() {
 
 if (runEtlBtn) runEtlBtn.addEventListener("click", runEtlSimulation);
 if (resetEtlBtn) resetEtlBtn.addEventListener("click", resetEtlSimulation);
-
-
-/* =========================================================
-   13. VITRINE INTERATIVA: PROJETOS RODANDO NA PRÁTICA
-   ========================================================= */
-const LIVE_DEMOS_DATA = [
-  {
-    xray: "ecommerce",
-    src: "assets/demos/ecommerce-streamlit-live.png",
-    repo: "https://github.com/tharcylojose/pipeline-ecommerce",
-    endpoint: "http://localhost:8501 • PostgreSQL 16 (:5433) + Apache Kafka",
-    alt: {
-      pt: "Dashboard Streamlit conectado ao PostgreSQL 16 com 2.082 pedidos ingeridos via Apache Kafka",
-      en: "Streamlit Dashboard connected to PostgreSQL 16 with 2,082 orders ingested via Apache Kafka"
-    },
-    kpis: {
-      pt: [
-        ["INGESTÃO REAL KAFKA → PG16", "2.082 pedidos gravados"],
-        ["RECEITA BRUTA ACUMULADA", "R$ 868.910,41 (Ticket R$ 417,34)"],
-        ["ORQUESTRAÇÃO AIRFLOW", "DAG agregacao_vendas (*/5 min)"]
-      ],
-      en: [
-        ["REAL KAFKA → PG16 STREAM", "2,082 orders persisted"],
-        ["ACCUMULATED GROSS REVENUE", "R$ 868,910.41 (Avg R$ 417.34)"],
-        ["AIRFLOW ORCHESTRATION", "DAG agregacao_vendas (*/5 min)"]
-      ]
-    }
-  },
-  {
-    xray: "ecommerce",
-    src: "assets/demos/ecommerce-airflow-live.png",
-    repo: "https://github.com/tharcylojose/pipeline-ecommerce",
-    endpoint: "http://localhost:8080/dags/agregacao_vendas/grid • Apache Airflow 2.9",
-    alt: {
-      pt: "Apache Airflow Web UI exibindo 25 execuções verdes (success) da DAG agregacao_vendas",
-      en: "Apache Airflow Web UI showing 25 green success runs of DAG agregacao_vendas"
-    },
-    kpis: {
-      pt: [
-        ["DAG AGENDADA", "agregacao_vendas (0:05:00)"],
-        ["HISTÓRICO DE EXECUÇÃO", "25+ runs consecutivos SUCCESS"],
-        ["TAREFA PYTHONOPERATOR", "agregar_vendas_por_categoria"]
-      ],
-      en: [
-        ["SCHEDULED DAG", "agregacao_vendas (0:05:00)"],
-        ["EXECUTION HISTORY", "25+ consecutive SUCCESS runs"],
-        ["PYTHONOPERATOR TASK", "agregar_vendas_por_categoria"]
-      ]
-    }
-  },
-  {
-    xray: "lakehouse",
-    src: "assets/demos/lakehouse-fastapi-live.png",
-    repo: "https://github.com/tharcylojose/ecommerce-lakehouse-cdc",
-    endpoint: "http://localhost:8000/docs#/Observabilidade/stats_oltp • FastAPI + PG16 WAL + Mongo rs0",
-    alt: {
-      pt: "Swagger UI da API FastAPI retornando HTTP 200 com contagens reais do PostgreSQL 16 e MongoDB 7",
-      en: "FastAPI Swagger UI returning HTTP 200 with real PostgreSQL 16 and MongoDB 7 counts"
-    },
-    kpis: {
-      pt: [
-        ["POSTGRESQL 16 (WAL CDC)", "25 clientes • 24 pedidos (R$ 74.059,22)"],
-        ["MONGODB 7 REPLICA SET", "240 eventos clickstream + 10 reviews"],
-        ["TESTE DE RESILIÊNCIA", "6 eventos de caos detectados"]
-      ],
-      en: [
-        ["POSTGRESQL 16 (WAL CDC)", "25 customers • 24 orders (R$ 74,059.22)"],
-        ["MONGODB 7 REPLICA SET", "240 clickstream events + 10 reviews"],
-        ["CHAOS ENGINEERING", "6 anomalous chaos events isolated"]
-      ]
-    }
-  },
-  {
-    xray: "aws",
-    src: "assets/demos/aws-localstack-live.png",
-    repo: "https://github.com/tharcylojose/pipeline-aws-local",
-    endpoint: "docker://localstack:4566 • AWS S3 (raw/processed) + AWS DynamoDB + Boto3",
-    alt: {
-      pt: "Execução real do pipeline ETL com LocalStack S3 e DynamoDB em container Docker",
-      en: "Real execution of AWS S3 and DynamoDB ETL pipeline on Docker LocalStack"
-    },
-    kpis: {
-      pt: [
-        ["INGESTÃO BUCKET S3 RAW", "clientes_lote_01.csv (50 linhas)"],
-        ["LIMPEZA PANDAS → S3 CLEAN", "14 linhas válidas • 36 filtradas"],
-        ["AUDITORIA AWS DYNAMODB", "Tabela resumo_arquivos atualizada"]
-      ],
-      en: [
-        ["S3 RAW BUCKET INGESTION", "clientes_lote_01.csv (50 rows)"],
-        ["PANDAS CLEAN → S3 PROCESSED", "14 valid rows • 36 filtered"],
-        ["AWS DYNAMODB LINEAGE", "resumo_arquivos audit item saved"]
-      ]
-    }
-  },
-  {
-    xray: "polyglot",
-    src: "assets/demos/onboarding-polyglot-live.png",
-    repo: "https://github.com/tharcylojose/onboarding-sql-nosql",
-    endpoint: "docker://onboarding_postgres:5432 + onboarding_mongo:27017 • Python + Pandas",
-    alt: {
-      pt: "Execução real cruzando PostgreSQL 16 e MongoDB 7 com promoção automática de status e relatório Pandas",
-      en: "Real execution joining PostgreSQL 16 and MongoDB 7 with automated status promotion and Pandas report"
-    },
-    kpis: {
-      pt: [
-        ["PERSISTÊNCIA POLIGLOTA", "40 colaboradores SQL ↔ MongoDB"],
-        ["TRANSIÇÃO ACID AUTOMÁTICA", "4 promovidos p/ 'ativo' (100% checklist)"],
-        ["OBSERVABILIDADE PANDAS", "Cálculo de % concluído e SLA >15 dias"]
-      ],
-      en: [
-        ["POLYGLOT PERSISTENCE", "40 employees joined SQL ↔ MongoDB"],
-        ["AUTOMATED ACID PROMOTION", "4 promoted to 'active' (100% checklist)"],
-        ["PANDAS ANALYTICS", "Completion % and >15d SLA tracking"]
-      ]
-    }
-  }
-];
-
-let activeLiveIdx = 0;
-const liveTabs = document.querySelectorAll(".live-tab");
-const liveImg = document.getElementById("live-demo-img");
-const liveEndpoint = document.getElementById("live-endpoint-url");
-const liveKpisBar = document.getElementById("live-kpis-bar");
-const liveOpenXray = document.getElementById("live-open-xray");
-const liveZoomLink = document.getElementById("live-zoom-link");
-const liveRepoLink = document.getElementById("live-repo-link");
-const liveImgTrigger = document.getElementById("live-img-trigger");
-
-function renderLiveDemo(idx, animate = true) {
-  const item = LIVE_DEMOS_DATA[idx];
-  if (!item || !liveImg) return;
-  activeLiveIdx = idx;
-
-  liveTabs.forEach((t, i) => {
-    const isAct = i === idx;
-    t.classList.toggle("active", isAct);
-    t.setAttribute("aria-selected", isAct ? "true" : "false");
-  });
-
-  const applyContent = () => {
-    liveImg.src = item.src;
-    liveImg.alt = item.alt[currentLang] || item.alt.pt;
-    if (liveEndpoint) liveEndpoint.textContent = item.endpoint;
-    if (liveZoomLink) liveZoomLink.href = item.src;
-    if (liveRepoLink) liveRepoLink.href = item.repo;
-    if (liveOpenXray) liveOpenXray.dataset.xrayTarget = item.xray;
-    if (liveKpisBar) {
-      const kpis = item.kpis[currentLang] || item.kpis.pt;
-      liveKpisBar.innerHTML = kpis
-        .map(([lbl, val]) => `<div class="live-kpi-chip"><span>${lbl}</span><strong>${val}</strong></div>`)
-        .join("");
-    }
-  };
-
-  if (animate) {
-    liveImg.classList.add("is-switching");
-    setTimeout(() => {
-      applyContent();
-      liveImg.classList.remove("is-switching");
-    }, 150);
-  } else {
-    applyContent();
-  }
-}
-
-liveTabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    const idx = parseInt(tab.dataset.liveIdx, 10);
-    renderLiveDemo(idx, true);
-  });
-});
-
-if (liveOpenXray) {
-  liveOpenXray.addEventListener("click", () => {
-    openXrayModal(liveOpenXray.dataset.xrayTarget || "ecommerce");
-  });
-}
-
-if (liveImgTrigger) {
-  liveImgTrigger.addEventListener("click", () => {
-    const current = LIVE_DEMOS_DATA[activeLiveIdx];
-    if (current) openXrayModal(current.xray);
-  });
-}

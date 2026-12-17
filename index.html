@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <!-- Scroll progress bar -->
@@ -38,7 +38,7 @@
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="#sobre" data-nav="sobre" data-i18n="nav.about">Sobre</a>
         <a href="#execucao" data-nav="execucao" data-i18n="nav.live">Ao Vivo</a>
-        <a href="#playground" data-nav="playground" data-i18n="nav.playground">Playground</a>
+        <a href="#playground" data-nav="playground" data-i18n="nav.playground">SQL &amp; ETL</a>
         <a href="#projetos" data-nav="projetos" data-i18n="nav.projects">Projetos</a>
         <a href="#stack" data-nav="stack" data-i18n="nav.stack">Stack</a>
         <a href="#formacao" data-nav="formacao" data-i18n="nav.edu">Formação</a>
@@ -311,100 +311,128 @@
       </div>
     </section>
 
-    <!-- VITRINE INTERATIVA: PROJETOS RODANDO NA PRÁTICA (TELAS REAIS EM DOCKER) -->
+    <!-- VITRINE INTERATIVA: PROJETOS RODANDO NA PRÁTICA (VÍDEO 30FPS + SIMULADOR + TERMINAL VIVO + CÓDIGO) -->
     <section id="execucao" class="section section-compact">
       <div class="container">
         <div class="section-header reveal">
           <div>
-            <span class="eyebrow" data-i18n="live.eyebrow">// EXECUÇÃO REAL EM CONTAINERS DOCKER</span>
+            <span class="eyebrow" data-i18n="live.eyebrow">// VÍDEO REAL EM DOCKER • SIMULADOR AO VIVO • CÓDIGO DE PRODUÇÃO</span>
             <h2 class="section-title" data-i18n="live.title">Projetos Rodando na Prática</h2>
-            <p class="section-subtitle" data-i18n="live.subtitle">Capturas e métricas reais extraídas dos pipelines em execução (Kafka, Airflow, FastAPI, PostgreSQL 16, MongoDB 7 e LocalStack AWS).</p>
+            <p class="section-subtitle" data-i18n="live.subtitle">Assista às gravações reais em Docker (30fps), opere os simuladores de eventos/API em tempo real ou inspecione o código Python/SQL de cada nó.</p>
           </div>
         </div>
 
         <div class="live-showcase-shell spotlight-card reveal">
           <div class="live-tabs" id="live-tabs" role="tablist" aria-label="Alternar demonstração de projeto em execução">
-            <button type="button" class="live-tab active" role="tab" aria-selected="true" data-live-idx="0" data-i18n="live.t0">📊 Streamlit + Kafka (2.082 pedidos)</button>
-            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="1" data-i18n="live.t1">⚙️ Apache Airflow DAG (25+ runs)</button>
-            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="2" data-i18n="live.t2">🏛️ FastAPI Lakehouse OLTP (200 OK)</button>
-            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="3" data-i18n="live.t3">☁️ AWS LocalStack (S3 + DynamoDB)</button>
-            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="4" data-i18n="live.t4">🗄️ SQL + MongoDB (Poliglota)</button>
+            <button type="button" class="live-tab active" role="tab" aria-selected="true" data-live-idx="0" data-i18n="live.t0">🎬 Streamlit + Kafka (2.922 pedidos)</button>
+            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="1" data-i18n="live.t1">🎬 Apache Airflow DAG (Trigger + Logs)</button>
+            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="2" data-i18n="live.t2">🎬 FastAPI Lakehouse (OLTP Vivo)</button>
+            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="3" data-i18n="live.t3">⌨️ AWS LocalStack (Terminal Vivo)</button>
+            <button type="button" class="live-tab" role="tab" aria-selected="false" data-live-idx="4" data-i18n="live.t4">⌨️ SQL + MongoDB (Terminal Vivo)</button>
           </div>
 
           <div class="live-browser-frame">
             <div class="live-browser-bar">
-              <div class="live-browser-dots" aria-hidden="true">
-                <span class="dot dot-red"></span>
-                <span class="dot dot-amber"></span>
-                <span class="dot dot-green"></span>
+              <div class="live-bar-left">
+                <div class="live-browser-dots" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-amber"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="live-url-pill">
+                  <span class="live-dot-mini"></span>
+                  <code id="live-endpoint-url">http://localhost:8501 • PostgreSQL 16 (:5433) + Apache Kafka Live Stream</code>
+                </div>
               </div>
-              <div class="live-url-pill">
-                <span class="live-dot-mini"></span>
-                <code id="live-endpoint-url">http://localhost:8501 • PostgreSQL 16 (:5433) + Apache Kafka</code>
-              </div>
+
               <div class="live-browser-actions">
+                <div class="live-mode-switch" role="group" aria-label="Modo de visualização">
+                  <button type="button" class="live-mode-btn active" data-live-mode="media" data-i18n="live.mMedia">🎬 Vídeo / Terminal</button>
+                  <button type="button" class="live-mode-btn" data-live-mode="sim" data-i18n="live.mSim">⚡ Operar ao Vivo</button>
+                  <button type="button" class="live-mode-btn" data-live-mode="code" data-i18n="live.mCode">💻 Código Real</button>
+                </div>
                 <button type="button" class="live-action-btn" id="live-open-xray" data-xray-target="ecommerce">
-                  <span>⚡</span>
-                  <span data-i18n="live.inspectBtn">Raio-X Completo</span>
-                </button>
-                <a href="assets/demos/ecommerce-streamlit-live.png" target="_blank" rel="noopener" class="live-action-btn" id="live-zoom-link">
                   <span>🔍</span>
-                  <span data-i18n="live.zoomBtn">Tela Cheia</span>
-                </a>
+                  <span data-i18n="live.inspectBtn">Raio-X</span>
+                </button>
                 <a href="https://github.com/tharcylojose/pipeline-ecommerce" target="_blank" rel="noopener" class="live-action-btn live-repo-btn" id="live-repo-link">
                   <span>GitHub ↗</span>
                 </a>
               </div>
             </div>
 
-            <div class="live-viewport-img-wrap" id="live-img-trigger" title="Clique para inspecionar arquitetura e métricas">
-              <img
-                src="assets/demos/ecommerce-streamlit-live.png"
-                alt="Dashboard Streamlit conectado ao PostgreSQL 16 com 2.082 pedidos ingeridos via Apache Kafka e agregados pelo Airflow"
-                id="live-demo-img"
-                class="live-demo-img"
-              />
-            </div>
+            <div class="live-stage-container" id="live-stage-container"></div>
 
-            <div class="live-kpis-bar" id="live-kpis-bar">
-              <div class="live-kpi-chip">
-                <span>INGESTÃO REAL KAFKA → PG16</span>
-                <strong>2.082 pedidos gravados</strong>
-              </div>
-              <div class="live-kpi-chip">
-                <span>RECEITA BRUTA ACUMULADA</span>
-                <strong>R$ 868.910,41 (Ticket R$ 417,34)</strong>
-              </div>
-              <div class="live-kpi-chip">
-                <span>ORQUESTRAÇÃO AIRFLOW</span>
-                <strong>DAG agregacao_vendas (*/5 min)</strong>
-              </div>
-            </div>
+            <div class="live-kpis-bar" id="live-kpis-bar"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- INTERACTIVE ETL PLAYGROUND -->
+    <!-- DATA LAB: CONSOLE SQL REAL EM WEBASSEMBLY (SQL.JS) + PIPELINE ETL -->
     <section id="playground" class="section section-compact">
       <div class="container">
         <div class="section-header reveal">
           <div>
-            <span class="eyebrow" data-i18n="etl.eyebrow">// SIMULADOR PRÁTICO DE DADOS</span>
-            <h2 class="section-title" data-i18n="etl.title">Playground Interativo: Pipeline ETL em Ação</h2>
+            <span class="eyebrow" data-i18n="sql.eyebrow">// MOTOR SQLITE 3.46 WEBASSEMBLY RODANDO NO NAVEGADOR</span>
+            <h2 class="section-title" data-i18n="sql.title">Data Lab: Console SQL Real &amp; Simulador ETL</h2>
+            <p class="section-subtitle" data-i18n="sql.subtitle">Consulte com SQL de verdade as tabelas exportadas dos containers Docker ou teste o pipeline de limpeza e deduplicação JSON.</p>
           </div>
-          <div class="etl-controls">
-            <button type="button" class="btn btn-primary btn-sm btn-shine" id="run-etl-btn">
-              <span>▶</span>
-              <span data-i18n="etl.runBtn">Executar Pipeline ETL</span>
-            </button>
-            <button type="button" class="btn btn-outline btn-sm" id="reset-etl-btn" data-i18n="etl.resetBtn">
-              ↺ Resetar Bruto
-            </button>
+          <div class="lab-mode-tabs">
+            <button type="button" class="lab-switch-btn active" data-lab-tab="sql" data-i18n="sql.tabSql">🗄️ Console SQL Real (Wasm)</button>
+            <button type="button" class="lab-switch-btn" data-lab-tab="etl" data-i18n="sql.tabEtl">🧹 Pipeline ETL (Dedup &amp; DLQ)</button>
           </div>
         </div>
 
-        <div class="etl-workbench spotlight-card reveal">
+        <!-- PANE 1: REAL WEBASSEMBLY SQL CONSOLE -->
+        <div id="lab-pane-sql" class="etl-workbench wasm-sql-workbench spotlight-card reveal">
+          <div class="sql-schema-bar">
+            <span class="schema-lbl" data-i18n="sql.tablesLbl">Tabelas reais carregadas:</span>
+            <button type="button" class="schema-table-pill" data-table="pedidos_raw">pedidos_raw (80)</button>
+            <button type="button" class="schema-table-pill" data-table="analytics_vendas_por_categoria">analytics_vendas_por_categoria (5)</button>
+            <button type="button" class="schema-table-pill" data-table="onboarding_funcionarios">onboarding_funcionarios (14)</button>
+            <button type="button" class="schema-table-pill" data-table="clientes_s3_tratados">clientes_s3_tratados (10)</button>
+            <button type="button" class="schema-table-pill" data-table="lakehouse_clickstream">lakehouse_clickstream (10)</button>
+          </div>
+
+          <div class="sql-presets-bar" id="wasm-sql-presets"></div>
+
+          <div class="etl-panes sql-panes">
+            <div class="etl-pane">
+              <div class="etl-pane-head">
+                <span><code>&gt;_</code> portfolio_warehouse.sqlite (SQL Editor)</span>
+                <button type="button" class="btn btn-primary btn-xs" id="wasm-sql-run">▶ Executar SQL (Ctrl+Enter)</button>
+              </div>
+              <textarea id="wasm-sql-input" class="wasm-sql-textarea" spellcheck="false" aria-label="Editor de consulta SQL"></textarea>
+            </div>
+
+            <div class="etl-pane">
+              <div class="etl-pane-head">
+                <span data-i18n="sql.resultTitle">Resultado Analítico &amp; Gráfico Automático</span>
+                <span class="pane-pill pill-ok" id="wasm-sql-status">Inicializando SQLite Wasm...</span>
+              </div>
+              <div class="sql-output-body">
+                <div id="wasm-sql-chart"></div>
+                <div id="wasm-sql-result"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANE 2: INTERACTIVE ETL PIPELINE SIMULATOR -->
+        <div id="lab-pane-etl" class="etl-workbench spotlight-card hidden">
+          <div class="etl-inline-toolbar">
+            <span class="schema-lbl" data-i18n="etl.eyebrow">// SIMULADOR DE HIGIENIZAÇÃO &amp; QUALITY GATE</span>
+            <div class="etl-controls">
+              <button type="button" class="btn btn-primary btn-sm btn-shine" id="run-etl-btn">
+                <span>▶</span>
+                <span data-i18n="etl.runBtn">Executar Pipeline ETL</span>
+              </button>
+              <button type="button" class="btn btn-outline btn-sm" id="reset-etl-btn" data-i18n="etl.resetBtn">
+                ↺ Resetar Bruto
+              </button>
+            </div>
+          </div>
           <div class="etl-stages-bar" id="etl-stages-bar">
             <div class="etl-stage" data-stage="0">
               <span class="etl-dot"></span>
@@ -513,9 +541,9 @@
 
             <h3 class="project-title" data-i18n="proj.p0Title">E-commerce Data Lakehouse &amp; CDC Platform</h3>
 
-            <button type="button" class="project-live-thumb" data-xray="lakehouse" aria-label="Ver captura real do E-commerce Data Lakehouse rodando">
-              <img src="assets/demos/lakehouse-fastapi-live.png" alt="FastAPI OLTP Swagger UI retornando HTTP 200 com métricas reais do PostgreSQL 16 e MongoDB 7" loading="lazy" />
-              <span class="thumb-badge"><span class="live-dot-mini"></span> <span data-i18n="proj.liveBadge">Rodando • PG16 + Mongo rs0 + FastAPI</span></span>
+            <button type="button" class="project-live-thumb" data-xray="lakehouse" aria-label="Ver vídeo real do E-commerce Data Lakehouse rodando">
+              <video src="assets/demos/lakehouse-fastapi-live.mp4" poster="assets/demos/lakehouse-fastapi-live.png" autoplay loop muted playsinline></video>
+              <span class="thumb-badge"><span class="live-dot-mini"></span> <span data-i18n="proj.liveBadge">🎬 Vídeo Real • PG16 WAL + Mongo rs0 + FastAPI</span></span>
             </button>
 
             <div class="mini-arch" aria-label="Fluxo da arquitetura">
@@ -563,9 +591,9 @@
 
             <h3 class="project-title" data-i18n="proj.p1Title">Pipeline de Pedidos de E-commerce</h3>
 
-            <button type="button" class="project-live-thumb" data-xray="ecommerce" aria-label="Ver captura real do Pipeline de E-commerce no Streamlit e Airflow">
-              <img src="assets/demos/ecommerce-streamlit-live.png" alt="Painel Streamlit e Airflow com 2.082 pedidos reais processados" loading="lazy" />
-              <span class="thumb-badge"><span class="live-dot-mini"></span> <span data-i18n="proj.liveBadgeEcom">Rodando • 2.082 Pedidos + 25 DAG Runs</span></span>
+            <button type="button" class="project-live-thumb" data-xray="ecommerce" aria-label="Ver vídeo real do Pipeline de E-commerce no Streamlit e Airflow">
+              <video src="assets/demos/ecommerce-streamlit-live.mp4" poster="assets/demos/ecommerce-streamlit-live.png" autoplay loop muted playsinline></video>
+              <span class="thumb-badge"><span class="live-dot-mini"></span> <span data-i18n="proj.liveBadgeEcom">🎬 Vídeo Real • 2.922 Pedidos + 26 DAG Runs</span></span>
             </button>
 
             <div class="mini-arch" aria-label="Fluxo da arquitetura">
@@ -928,6 +956,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite">E-mail copiado para a área de transferência!</div>
 
-  <script src="script.js?v=11"></script>
+  <script src="assets/vendor/sql-wasm.js"></script>
+  <script src="script.js?v=12"></script>
+  <script src="live-labs.js?v=12"></script>
 </body>
 </html>
